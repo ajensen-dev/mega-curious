@@ -1,0 +1,384 @@
+,Customer ID,Customer Name,Zip Code
+1,909,Adams County Integrated Health Services,99344
+2,755,Assisted Recovery Centers of America,63109
+3,735,Atlantis Health Services,79905
+4,1240,Blackhawk Plastic Surgery,94506
+5,981,Branford Counseling Center,06405
+6,780,CVP Health,45242
+7,689,Cahaba Center for Mental Health,36701
+8,586,Canyon Eye Associates,43213
+9,936,Carey Counseling Center Inc,38242
+10,978,Central Eye Care,60005
+11,873,Central Kansas Mental Health Center,67401
+12,555,Central Texas Mental Health,78664
+13,791,Children's Center of Hamden,06517
+14,1238,Clevens Face & Body Specialists,32935
+15,1217,Community Medical Group,33126
+16,759,Community for New Direction,43204
+17,799,Compulink Demo,91320
+18,671,Creekside Vision,49058
+19,675,Cumberland County Guidance Center,08332
+20,952,DCCCA,66047
+21,1194,Empire Eye and Laser Center,93309
+22,1162,Eugene Eye Care,97401
+23,650,Eye Associates of South Texas,78230
+24,844,Eye Associates of Tucson,85712
+25,1225,Eye Care Institute,95403
+26,537,Eye Specialists of Mid-Florida,33880
+27,1127,Eye Surgeons Associates,52722
+28,1081,Family Guidance Center,64506
+29,716,"Family Resource Center of NorthWest Ohio, Inc.",45840
+30,994,Family and Community Services,44481
+31,1021,Gateways Hospital & Mental Health Center,90026
+32,1103,Glaucoma Eye Center,49525
+33,1192,Hamilton Physicians Services,30720
+34,638,"Heart South Cardiovascular Group, P.C.",35007
+35,942,Heaton Eye Associates,75701
+36,1022,Horizon Eye Care,08402
+37,1041,Horizon Eye Specialists & LASIK Center,85054
+38,796,Independence Center,63108
+39,1118,Inland Urology Medical Group,91767
+40,1245,Internal Medicine Associates,99508
+41,619,Iowa Ortho,50314
+42,1255,Kansas City Urology Care,66211
+43,839,Lakes Dermatology,55306
+44,834,Lutheran Social Services of South Dakota,57105
+45,802,Maryland Eye Care Center,20783
+46,1066,McCook Clinic,69001
+47,798,Modernizing Medicine Demo Firm 2 (Ortho),95661
+48,1185,Nevada Eye Physicians,89106
+49,815,"North Homes, Inc.",55744
+50,683,"Northern Tier Counseling, Inc.",18848
+51,874,Oakland Family Services,48341
+52,1140,Open Water Counseling and Recovery,44484
+53,956,Partners with Families and Children,99204
+54,768,Pathways Counseling and Growth Center,44035
+55,1123,Peninsula Behavioral Health,98362
+56,1210,Pepose Vision,63017
+57,993,Plastic Surgery Center,67206
+58,538,Premier HealthCare Associates,23294
+59,676,"Pyramid Healthcare, Inc.",16635
+60,-1,Referral External Provider,
+61,1169,Retina Care Oregon,97306
+62,1190,Retina Consultants of Nevada,89144
+63,960,Retina Institute of Illinois,60714
+64,648,Rothbaum Eye & Vision,46062
+65,419,SOMC Occupational Medicine,45662
+66,1235,Skin Wellness Physicians,34114
+67,800,South East Alaska Regional Health Consortium,99929
+68,910,Southeast Missouri Behavioral Health,63640
+69,114,"Southeast Texas Ear, Nose, and Throat",77701
+70,1151,Spring Dermatology,77379
+71,1152,Super Dermatology,30013
+72,1142,Texan Eye,78731
+73,1242,The Eye Center of Natchez,39120
+74,1168,University Eye Specialists,37922
+75,1250,University Surgical Associates,37403
+76,1026,Urology Austin,78745
+77,717,Volunteers of America Alaska,99503
+78,693,West Coast Retina,94109
+79,728,Western Mental Health Center,56258
+80,777,Youable Emotional Health,55423
+81,1052,Pacific Cardiovascular & Vein Institute,93003
+82,857,Young House Behavioral Health,52601
+83,1078,Great Lakes Eye Care,49085
+84,805,VIP Community Mental Health Center,90031
+85,1272,Erdey Searcy Eye Group,43213
+86,1282,"Catholic Charities, Inc. - Archdiocese of Hartford",06513
+87,1295,Suncoast Orthopaedic Institute,34292
+88,1223,Family Health Source,32720
+89,1135,Respiratory Critical Care and Sleep Medicine Associates,32207
+90,1298,Piedmont Eye Center,24502
+91,1300,Colorado Retina Associates,80207
+92,1301,Bridgeview Eye Partners,46992
+93,1299,South Central Medical & Resource Center,73052
+94,2,Vital Interaction,78738
+95,1035,Dermatology Partners,19508
+96,581,Athena Health Demo Customer,
+97,814,Acadiana Area Human Services District,70506
+98,944,Allied Eye Physicians & Surgeons,45429
+99,954,Andover Eye Associates,01810
+100,1230,Ascend Vision Partners,32803
+101,1220,Associates in Plastic Surgery,23454
+102,530,Berkeley Eye Center,77027
+103,784,Canopy Children's Solutions,39216
+104,623,Central Florida Eye Institute,34474
+105,1088,Central Florida Primary Care,32792
+106,1006,Central Texas Retina Institute,78212
+107,835,Central Vision Eyecare,17847
+108,1036,Cerner Demo,
+109,1014,"Chester T. Roe III, MD",80246
+110,1228,City Dermatology Institute,19020
+111,757,Community Health Alliance,45014
+112,1224,Community Health Alliance - NV,89502
+113,1122,Cook Inlet Tribal Council,99508
+114,391,Corpus Christi Urology Group,78411
+115,640,Davis Vision Center,84009
+116,711,Desert Kidney Associates,85210
+117,1216,DiGaetano Cataract,32114
+118,1160,Discover Vision Centers,64055
+119,1195,"Dominion Eye Care, PC",20109
+120,1156,East Michigan Eye Center,48532
+121,1227,Florida Eye Associates,32901
+122,1167,Gateway CSB,31523
+123,710,Grayhawk Eye Center,85255
+124,920,Health Connect America,37027
+125,1260,Heart Care Center of Illinois,60464
+126,1251,Hiawatha Valley MHC,55987
+127,1086,Houston Eye Associates,77025
+128,123,IWS Childrens Clinic,60160
+129,1233,Invision Eyecare,08701
+130,928,"JAMHI Health & Wellness, Inc.",99801
+131,1170,Jacksonville Medical Care,72076
+132,908,Jewish Family Service of Colorado,80231
+133,941,Kunesh Eye Center,45419
+134,1165,LSS Health Center,43215
+135,698,Legacy Treatment Services,08036
+136,761,Lighthouse Behavioral Health Solutions,43213
+137,1075,Magie Smith Charton Eye Clinic,72032
+138,809,Marcos A. Lopez M.D.,60622
+139,1064,Massengale Eye Care,73160
+140,729,Metropolitan Human Services District,70114
+141,1157,Michigan Eyecare Institute,48126
+142,810,Mid-Ohio Behavioral Health,43701
+143,1171,Minnesota Retina Associates,55427
+144,806,Modern Psychiatry and Wellness,45069
+145,1189,NV Eye Surgery,89052
+146,1186,New Eyes,89106
+147,1197,Northwest Eye,55427
+148,101,Obstetrics and Gynecology Associates,75028
+149,616,Oregon Urology Institute,97477
+150,769,Ouachita Behavioral Health and Wellness,71913
+151,916,Pend Oreille County Counseling Services,99156
+152,885,Pillars Community Health,60526
+153,652,QSI CareLogic Demo11,37238
+154,657,QSI CareLogic Demo4,37238
+155,659,QSI CareLogic Demo6,37238
+156,1159,Retina Specialists of Colorado,80012
+157,770,Richard Hall CMHC of Somerset County,08807
+158,1203,Riverside EyeCare,96001
+159,719,Safer Foundation,60661
+160,1131,Sales Sandbox,78704
+161,1111,Sandbox Account,89052
+162,713,Scioto Paint Valley Mental Health Center,45601
+163,884,Solano Eye Specialists,95687
+164,870,South Middlesex Opportunity Council,01702
+165,863,Southeastern Ohio Counseling Center,43768
+166,695,Stress Care of New Jersey,07747
+167,764,Swanson Center,46360
+168,1060,Texas Regional Eye Center,77802
+169,979,The Crossroads Center,45219
+170,991,The Eye Center,63031
+171,1028,The Eye Clinic of Florida,33542
+172,1116,The Otlowski Center,08861
+173,1239,The Spiegel Center,02459
+174,1106,Tran Vision Center,78041
+175,1206,Traverse City Eye,49684
+176,436,"Tuscaloosa  Lung, Critical Care & Sleep",35401
+177,730,Vantage Health System,07628
+178,516,Verdier Eye Center,49546
+179,398,Village Pediatrics LLC,66206
+180,811,Vision Care Associates,02891
+181,1001,Volunteers of America Oregon,97214
+182,1115,Waccamaw Dermatology,29572
+183,727,West Bergen Mental Healthcare,07450
+184,1202,Wichita Falls Gastroenterology Associates,76301
+185,1175,Kennedy Community Health Center,01605
+186,1286,Refine Dermatology,37922
+187,1253,Union Community Health Center,10458
+188,1258,The Clifford W. Beers Guidance Clinic,06511
+189,485,Minnesota Eye Consultants,55431
+190,1279,Rural Medical Services,37821
+191,1085,ESD Pediatric Group,45150
+192,1288,Austin Retina,78705
+193,1273,Hamilton Community Health Network,48505
+194,1290,Roane County Family Health Care,25276
+195,1297,Orange Blossom Family Health,32805
+196,740,Brightview Health,45206
+197,1306,Amelia Heart and Vascular Center,22206
+198,950,Access Eye,22405
+199,58,AdvancedMD Sandbox,84095
+200,876,Alexandria Ophthalmic Associates,22314
+201,701,All Access Mental Health,08540
+202,126,Allscripts API Demo Customer,60654
+203,500,Arkansas Department of Health,72201
+204,1087,Associated Eye Care Inc,43623
+205,846,Associates in Ophthalmology,48334
+206,1174,BCOM Health,33021
+207,549,Bennett & Bloom Eye Centers,40014
+208,726,Boling Vision Center,46514
+209,571,Cardiovascular and Arrhythmia Institute,85209
+210,1050,Castellano & McKee Eye Associates,10591
+211,917,Catalyst Life Services,44907
+212,697,Catholic Charities Central Washington,98908
+213,970,Catholic Charities of Southwestern Ohio,45237
+214,724,Central Alabama Wellness,35045
+215,714,"Central Nassau Guidance and Counseling Services, Inc.",11801
+216,511,Centricity Demo,78701
+217,1058,Chiasson Eye Care Center - Raceland,70394
+218,1263,Chicago Family Health Center,60617
+219,1246,Children's Center,98683
+220,603,Claris Eye Care & Surgery,55337
+221,1119,Columbia River Eye Center,99352
+222,1099,Community Counseling Center of Ashtabula County,44004
+223,1039,Community Resources for Justice,02116
+224,413,Cutaneous Surgery Center of Austin,78759
+225,494,Dermatology Consultants,24503
+226,750,DuPage County Health Department,60187
+227,789,DuPage Ophthalmology,60148
+228,1143,Ecker Center for Behavioral Health,60123
+229,1147,Envision Eye Specialists,63026
+230,1009,Eye Specialists of Georgia,30315
+231,1065,EyeCare Specialties,70360
+232,1247,FamilyCare Health Centers,25560
+233,36,Greenway Demo Customer,30117
+234,1265,Her Complete Healthcare,76132
+235,1215,Hill Vision Services,63141
+236,124,IWS Childrens Clinic Dental,60160
+237,427,Jackson Eye Associates,39110
+238,1214,John F. Kennedy Behavioral Health Center,19102
+239,1108,Journey Healthcare,15668
+240,1077,Kessel Dermatology,08690
+241,1121,Kodiak Area Native Association,99615
+242,679,"LifeSkills, Inc.",42103
+243,733,Lifeline Connections,98668
+244,886,Longwood Eye,01089
+245,1218,Mann Eye Institute,77004
+246,1208,Mazan Rabadi MD,10708
+247,1205,Mid-America Gastro-Intestinal Consultants,64111
+248,1241,Middle Flint Health & Wellness,31709
+249,732,"Montgomery Area Mental Health Authority, Inc.",36107
+250,1113,Mountain Valley Eye Institute,84098
+251,1277,NextGen API Test Account,78746
+252,91,Northlake OBGYN,75230
+253,1254,Ophthalmology Associates of San Antonio,78218
+254,1029,Oregon Community Programs,97401
+255,718,Oxford County Mental Health Services,04276
+256,742,"Pathology and Laboratory Medicine, P.C.",30341
+257,71,Pediatric Associates of Austin,78731
+258,624,Premier Eye Care & Surgery,60089
+259,130,SOMC - Cancer and Infusion Center,45662
+260,1031,Saddleback Dermatology,92630
+261,1187,Shepherd Eye Center,89149
+262,869,Short Hills Ophthalmology,07078
+263,1188,Sierra Nevada Eye Center,89521
+264,1257,Snead Eye Group,33907
+265,688,St. Vincent Family Services,43205
+266,1150,"Steven D. Zelko, M.D., Inc.",93109
+267,1125,Swan Medical,95032
+268,664,Talbert House,45206
+269,744,The Adanta Group,42501
+270,1128,Thomas Medical Practice,49014
+271,1199,TriCounty Eye Institute,92882
+272,705,UMCH Family Services,43215
+273,1166,Urology Group of Southern California,90017
+274,1130,Veritas Men's Clinic,80228
+275,1207,Vision Care Ophthalmology,46805
+276,690,Volunteer Behavioral Health Care System,37405
+277,1234,Washington Eye Care,98006
+278,792,Wayside Youth and Family Support Network,01701
+279,720,West Tennessee Healthcare,38301
+280,973,Wyoming Retina Associates,82601
+281,773,Youth Opportunities Upheld Inc.,01604
+282,1181,Zion Eye Institute,84790
+283,627,iMedicWare Demo Account,07728
+284,1252,Azul Cosmetic Surgery and Medical Spa,33912
+285,1280,Choices for Life of GA,31602
+286,1082,Galiani Ophthalmology Associates,19608
+287,1248,CommuniCare,78640
+288,1098,Jade Wellness Center,15146
+289,1072,Columbia Pain Management,97031
+290,836,DeCoach Rehabilitation Centre,45014
+291,1293,Reach Counseling Services,44142
+292,1101,Eye Care and Vision Associates,14221
+293,1303,EyeCare Associates of South Tulsa,74133
+294,1305,Lind EyeCare,68845
+295,881,Path Integrated Healthcare,45238
+296,1229,Metro Dermatology,10451
+297,1141,Adams County Health Center,83612
+298,612,Azar Eye Clinic,70506
+299,678,"BHcare, Inc.",06473
+300,1044,Bopp Dermatology and Facial Plastic Surgery,70002
+301,925,Capital Eye Consultants,32308
+302,490,CareCloud Demo,33126
+303,1047,Chiasson Eye Care Center - Thibodaux,70301
+304,692,Claris Vision,02903
+305,823,Community Behavioral Health,45011
+306,1271,Community Health Center of Franklin County,01301
+307,1222,Comprehensive Dermatology of Long Beach,90807
+308,1025,Coryell Health,76528
+309,772,Crossroads Counseling Inc.,17701
+310,1261,Dell Laser Consultants,78746
+311,3,Demo Customer,78738
+312,969,"Drs. McIntyre, Garza, Avila and Jurica, Optometrists",78411
+313,1117,ECW Demo,
+314,1256,"Esther V. Rettig, MD PA",67460
+315,1182,Evergreen Eye Center,98003
+316,760,Excelsior Wellness,99208
+317,1183,Eye Associates Northwest,98107
+318,998,Eye Associates of Gainesville,32606
+319,862,Eye Care Associates of St. Louis,63117
+320,1196,Eye Care Center of Napa Valley,94558
+321,1264,Eye Physicians and Surgeons of Arizona,85306
+322,1134,Family Health Care,49601
+323,865,Family Service Rochester,55901
+324,1148,Florida Sleep Specialists,34209
+325,738,Foundations Behavioral Health Services,45822
+326,610,Friedberg Eye Associates,08096
+327,1287,GraceMed Health Center,67214
+328,111,Great Lakes Surgical Associates,48801
+329,919,Greenleaf Family Center,44304
+330,560,Harvard Eye Associates,92653
+331,1051,Hattiesburg Eye Clinic,39402
+332,929,Highland Health Systems,36202
+333,96,Kid Care Pediatrics,76137
+334,1179,Lehigh Valley Center for Sight,18104
+335,1200,Mahajan Therapeutics,75057
+336,1109,Maine Eye,04102
+337,891,Malik Eye Care,10040
+338,661,McDonald Eye Associates,72703
+339,1129,Mid-State Health Center,03264
+340,797,Modernizing Medicine Demo Firm 1 (ENT),33431
+341,1266,NJ Sports Spine & Wellness,07751
+342,987,New Horizons Behavioral Health,31901
+343,859,Olympus Eye Associates,84121
+344,696,Omni Community Health,37211
+345,703,"Perception Programs, Inc.",06226
+346,1289,"PrairieStar Health Center, Inc.",67502
+347,656,QSI CareLogic Demo3,37238
+348,658,QSI CareLogic Demo5,37238
+349,1149,Regional Primary Care,63703
+350,1184,Retina Institute of Washington,98055
+351,1204,Richens Eye Center,84770
+352,1155,Southeast Community Health Systems,70791
+353,712,Southern Ohio Medical Center,45662
+354,1209,Stephenville Medical Center,76401
+355,1243,Team Recovery,43623
+356,1046,The Dermatology Clinic,07728
+357,1000,The Eye MDs,26105
+358,584,The Recovery Council,45133
+359,1158,Triad Internal Medicine,27205
+360,945,Triumph Treatment Services,98901
+361,1146,True Vision,84403
+362,992,Tulsa Eye Associates,74136
+363,841,West Side Pediatrics,89128
+364,1090,Whitson Vision,46240
+365,1268,Wolf Eye Center,99654
+366,110,Women's Specialists of New Mexico,87106
+367,1244,Associated Dermatologists,32174
+368,1089,Geneva Eye Clinic,60134
+369,1267,Midwest Dermatology,68701
+370,1262,Z-Dermatology & Skin Wellness Center,92648
+371,1283,Ridge Eye Care,95928
+372,1259,Oklahoma Eye Institute,73505
+373,631,Feinerman Vision Center,92663
+374,1284,Minnie Hamilton Health System,26147
+375,1120,Dermatology Realm,38138
+376,1296,Community Council of Idaho,83607
+377,1278,JTCHS,33142
+378,1302,Cataract & Laser Institute,46804
+379,1304,Davis Eye Center,44221
+380,1292,Coplin Health Systems,26143
+381,1270,Dr. Black's Eye Associates of Southern Indiana,47130
+382,1294,Coastal Dermatology Institute,29579
+383,1269,Edgewater Health,46402
